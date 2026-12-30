@@ -1,0 +1,55 @@
+name: Report a problem
+description: Something did not work as expected
+title: "[Problem] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove personal details. Never post license keys, API keys, passwords or private screenshots.
+  - type: textarea
+    id: said
+    attributes:
+      label: What did you say or type?
+      placeholder: "Chrome mein YouTube chalao"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you give the command?
+      options:
+        [
+          "On the PC, by voice",
+          "On the PC, by typing",
+          On the phone,
+          Installation,
+          Dashboard or website,
+        ]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Chitti version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language in Voice Studio
+      placeholder: "Hinglish"
