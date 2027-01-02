@@ -69,7 +69,7 @@ Every release lists the SHA-256 hash of its installer. Compare it before you ope
 Get-FileHash .\Chitti-2.0-Setup.exe -Algorithm SHA256
 ```
 
-The value must equal `setup_sha256` in that release's `release.json` and in its notes. Chitti only comes from this repository and from [chitti.ajsystemsoft.in](https://chitti.ajsystemsoft.in). Do not install copies from anywhere else.
+The value must equal `installer_sha256` in that release's `release.json` and in its notes. Chitti only comes from this repository and from [chitti.ajsystemsoft.in](https://chitti.ajsystemsoft.in). Do not install copies from anywhere else.
 
 > **Windows SmartScreen:** the installer is not code-signed yet, so Windows may show “Windows protected your PC”. Check the hash first. If it matches, choose **More info** and then **Run anyway**.
 
